@@ -107,6 +107,4 @@ Python, pandas, NumPy, scikit-learn, Matplotlib e Seaborn.
 
 ## Autora
 
-**Aline Lima** | [GitHub](https://github.com/alinelimx)
-
-Projeto sob licença [MIT](LICENSE).
+**Aline Lima** | [GitHub](https://github.com/alinelimx) | [Linkedin](https://www.linkedin.com/in/alinelimnsc/)
