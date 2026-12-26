@@ -1,4 +1,4 @@
-# Previsão de Inadimplência em Cobranças B2B
+# Previsão de Inadimplência em Cobranças 
 
 Modelo de machine learning que estima a probabilidade de uma cobrança ser paga com **5 dias ou mais de atraso**, para que a operação saiba, antes do vencimento, onde concentrar as ações de cobrança.
 
