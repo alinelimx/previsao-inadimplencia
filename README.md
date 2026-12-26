@@ -2,11 +2,13 @@
 
 Modelo de machine learning que estima a probabilidade de uma cobrança ser paga com **5 dias ou mais de atraso**, para que a operação saiba, antes do vencimento, onde concentrar as ações de cobrança.
 
-Projeto desenvolvido como case técnico de um processo seletivo para Cientista de Dados Júnior.
+Projeto desenvolvido a partir do [case técnico da Datarisk](https://github.com/datarisk-io/datarisk-case-ds-junior) para Cientista de Dados Júnior. O enunciado e os dados são da empresa; a análise e o modelo são meus.
 
 ## Resultado
 
 O modelo final, um `HistGradientBoostingClassifier`, alcançou **ROC-AUC de 0,938** e **PR-AUC de 0,580** na validação que simula as condições reais de uso. A taxa de inadimplência nesse período é de 6,26%, que é também o PR-AUC esperado de um modelo aleatório.
+
+Na prática, **acionar os 10% de cobranças com maior risco previsto alcança 71,1% de toda a inadimplência do período**. Nesse grupo, 44,5% das cobranças são de fato inadimplentes, cerca de sete vezes a taxa geral. Esse cálculo foi feito depois do notebook, no mesmo cenário de validação, e está na [apresentação do projeto](apresentacao.pdf).
 
 | Modelo | ROC-AUC | PR-AUC | Brier |
 |---|---|---|---|
@@ -84,22 +86,21 @@ Três características guiaram a solução:
 | Arquivo | Conteúdo |
 |---|---|
 | `case_datarisk_final.ipynb` | Análise completa, da limpeza dos dados à previsão final |
+| [`apresentacao.pdf`](apresentacao.pdf) | Slides de apresentação do projeto |
 | `submissao_case.csv` | Probabilidades previstas para a base de teste |
 | `requirements.txt` | Versões das bibliotecas |
 | `imagens/` | Gráficos usados neste README |
 
 ## Como executar
 
-Os dados foram fornecidos pela empresa durante o processo seletivo e não estão neste repositório. O notebook está salvo com todos os resultados e gráficos, e pode ser lido sem ser executado.
+O notebook está salvo com todos os resultados e gráficos, e pode ser lido sem ser executado.
 
-Para quem tem acesso às bases, com Python 3.11:
+Para reproduzir a análise, baixe os quatro arquivos `.csv` da pasta [`data`](https://github.com/datarisk-io/datarisk-case-ds-junior/tree/HEAD/data) do repositório oficial do case e coloque-os na mesma pasta do notebook, ou em outra indicada em `DATA_DIR`. Depois, com Python 3.11:
 
 ```bash
 pip install -r requirements.txt jupyter
 jupyter notebook case_datarisk_final.ipynb
 ```
-
-Os quatro arquivos `.csv` devem ficar na mesma pasta do notebook, ou em outra indicada em `DATA_DIR`.
 
 ## Tecnologias
 
